@@ -10,4 +10,5 @@ g^((n)) (E)=∑_k▒〖〖σ_k/M_k   g〗_k (E) 〗.                            
 
 σk, and Mk, are the total neutron scattering cross-section, and mass of kth species.
 ![image](https://github.com/user-attachments/assets/5522a8cd-d8b0-4e8d-92e1-a91aa4d7540b)
+
 Figure (a,d) The calculated partial and total phonon density of states using molecular dynamics trajectories in Na3PS4 14. (e) The neutron-weighted phonon density of states was obtained using the calculated partial density of states using equation (5). (f) The measured phonon density of states using neutron inelastic scattering experiments14.
